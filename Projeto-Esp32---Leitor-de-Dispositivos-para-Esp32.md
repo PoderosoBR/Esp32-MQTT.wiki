@@ -1,4 +1,4 @@
-# Projeto Esp32 - Leitor de Dispositivos para Esp32
+# 
 Nome (Name)
 Objetivo (Purpose)
 Entradas (Inputs)
